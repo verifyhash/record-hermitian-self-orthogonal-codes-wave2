@@ -1,0 +1,31 @@
+{
+  "title": "Six Record Quaternary Hermitian Self-Orthogonal Linear Codes Improving Open Dual-Distance & CRSS Stabilizer Bounds (Wave 2)",
+  "upload_type": "software",
+  "description": "Six explicit GF(4)-linear Hermitian self-orthogonal codes ([45,10,18]_4, [49,15,18]_4, [76,17,30]_4, [77,15,36]_4, [79,15,38]_4, [81,18,34]_4) with exact dual distances d(C^{perp_H}) = 6, 8, 8, 7, 7, 8, yielding pure CRSS binary stabilizer codes [[45,25,6]]_2, [[49,19,8]]_2, [[76,42,8]]_2, [[77,47,7]]_2, [[79,49,7]]_2, and [[81,45,8]]_2 that strictly improve six 2006 codetables.de lower bounds.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "coding theory",
+    "Hermitian self-orthogonal codes",
+    "GF(4)",
+    "quasi-cyclic codes",
+    "quasi-twisted codes",
+    "CRSS stabilizer codes",
+    "quantum error correction",
+    "MacWilliams identity"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-hermitian-self-orthogonal-codes-wave2/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
